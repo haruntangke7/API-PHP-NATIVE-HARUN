@@ -1,0 +1,7 @@
+<FilesMatch "\.(php|phar|phtml)$">
+    Deny from all
+</FilesMatch>
+
+
+
+
